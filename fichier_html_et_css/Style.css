@@ -1,0 +1,66 @@
+body {
+    background-color: lightblue;
+    
+}
+
+.navbar {
+    background-color: #4a7fce; 
+    display: flex;             
+    justify-content: space-between;
+    align-items: center;       
+    padding: 10px 20px;        
+}
+
+.navbar a {
+    color: rgb(6, 48, 96);      
+    text-decoration: none; 
+    font-weight: bold; 
+}
+
+.navbar ul {
+    display: flex;       
+    list-style: none;    
+    margin: 0;
+    padding: 0;
+    gap: 15px; 
+}
+
+.btn3{
+    background-color: #3498db;
+    color: white;
+    margin-left: 20px;  
+    margin-top: 10px;
+}
+
+.p1{
+    color: black;
+    margin-left: 1000px;  
+    margin-top: 0px;
+}
+
+table{
+    border: 1px solid black;
+    width: 80%;
+  margin: 20px auto; 
+}
+
+th, td{
+    border: 1px solid black;
+    padding: 8px;
+}
+
+.zone {
+  border: 1px solid black;   
+  padding: 15px;             
+  width: 400px;             
+  height: 150px;            
+  background-color: #f9f9f9; 
+}
+
+textarea{
+    resize: none;
+}
+.Soumettre{
+    display: block;     
+    margin: 1px 10px ;
+}
